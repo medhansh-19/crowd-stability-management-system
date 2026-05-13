@@ -1,6 +1,6 @@
 # CSMS Premium v5.0 - Complete Package
 
-## 🎉 What's Included
+##  What's Included
 
 This is the **complete, production-ready CSMS system** with:
 
@@ -18,7 +18,7 @@ This is the **complete, production-ready CSMS system** with:
 
 ```
 csms-premium/
-├── app_final_premium.py      # Main application (PREMIUM UI)
+├── app.py      # Main application (PREMIUM UI)
 ├── metrics.py                 # Improved CSI calculation with validation
 ├── alert_system.py            # Sound alerts + sustained tracking
 ├── config.py                  # Improved configuration
